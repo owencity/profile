@@ -16,12 +16,12 @@
   "rewrites": [
     {
       "source": "/bangeo",
-      "has": [{ "type": "host", "value": "www.devkdk.com" }],
+      "has": [{ "type": "host", "value": "jungsan.devkdk.com" }],
       "destination": "https://140.245.109.32/bangeo"
     },
     {
       "source": "/bangeo/:path*",
-      "has": [{ "type": "host", "value": "www.devkdk.com" }],
+      "has": [{ "type": "host", "value": "jungsan.devkdk.com" }],
       "destination": "https://140.245.109.32/bangeo/:path*"
     },
     { "source": "/(.*)", "destination": "/index.html" }
