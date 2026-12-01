@@ -202,6 +202,13 @@ export function PortfolioHome() {
               프로젝트
             </a>
             <a
+              href="https://www.devkdk.com/bangeo"
+              data-html2canvas-ignore
+              className="px-4 py-3 text-[15px] font-medium text-zinc-700 transition hover:text-zinc-900"
+            >
+              대방어지도
+            </a>
+            <a
               href={profile.links.externalBlog}
               target="_blank"
               rel="noreferrer"
